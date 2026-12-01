@@ -1,6 +1,6 @@
 [
-  (object)
-  (array)
+  "{"
+  "["
 ] @indent
 
 [

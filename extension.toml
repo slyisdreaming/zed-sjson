@@ -9,5 +9,5 @@ repository = "https://github.com"
 [grammars.sjson]
 #repository = "https://github.com/slyisdreaming/zed-sjson"
 repository = "file:///home/sly/Projects/zed-sjson"
-rev = "cf55c8080a03c4c3059b9e07c50c446f07dfde09"
+rev = "74909f1fbf4918c9c74c8f6333bf815a934dae1c"
 path = "tree-sitter-sjson"
