@@ -1,0 +1,13 @@
+id = "sjson"
+name = "SJSON"
+version = "0.1.0"
+schema_version = 1
+authors = ["Alexander Vishnevsky <slyisdreaming@gmail.com>"]
+description = "Bitsquid Simplified JSON (SJSON)"
+repository = "https://github.com"
+
+[grammars.sjson]
+#repository = "https://github.com/slyisdreaming/zed-sjson"
+repository = "file:///home/sly/Projects/zed-sjson"
+rev = "d7a5219"
+path = "grammars/sjson"

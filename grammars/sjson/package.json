@@ -1,0 +1,10 @@
+{
+  "name": "tree-sitter-sjson",
+  "version": "0.1.0",
+  "description": "Bitsquid SJSON grammar for tree-sitter",
+  "main": "bindings/node",
+  "license": "MIT",
+  "devDependencies": {
+    "tree-sitter-cli": "^0.22.0"
+  }
+}
