@@ -7,7 +7,7 @@ description = "Bitsquid Simplified JSON (SJSON)"
 repository = "https://github.com"
 
 [grammars.sjson]
-#repository = "https://github.com/slyisdreaming/zed-sjson"
-repository = "file:///home/sly/Projects/zed-sjson"
-rev = "5dc99c58e874c16e1c9b03af671a73adcfff70d8"
+repository = "https://github.com/slyisdreaming/zed-sjson"
+#repository = "file:///home/sly/Projects/zed-sjson"
+rev = "468899b23e24de8a5f8d83f9e99af89388b8cc27"
 path = "tree-sitter-sjson"
