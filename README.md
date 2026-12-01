@@ -121,7 +121,7 @@ actions = {
 
 ## Usage in Odin
 
-The [Odin](https://odin-lang.org) standard library (`core:encoding/json`) supports both **JSON5** and **SJSON** out of the box—no external dependencies required. You simply pass `.JSON5` or `.SJSON` as the specification argument to `json.unmarshal` or `json.parse`.
+The [Odin](https://odin-lang.org) standard library (`core:encoding/json`) supports both **JSON5** and **SJSON** out of the box. Pass `.JSON5` or `.SJSON` as the specification argument to `json.unmarshal` or `json.parse`.
 
 ```odin
 package main
@@ -131,51 +131,51 @@ import "core:fmt"
 import "core:os"
 
 Config :: struct {
-	devices: struct {
-		gamepad: struct {
-			left_stick_deadzone:  f32,
-			right_stick_deadzone: f32,
-		},
-	},
-	actions: map[string]Action,
+  devices: struct {
+    gamepad: struct {
+      left_stick_deadzone:  f32,
+      right_stick_deadzone: f32,
+    },
+  },
+  actions: map[string]Action,
 }
 
 Action :: struct {
-	type:      string,
-	normalize: bool,
-	bindings:  []Binding,
+  type:      string,
+  normalize: bool,
+  bindings:  []Binding,
 }
 
 Binding :: struct {
-	device:  string,
-	key:     string,
-	axis:    string,
-	trigger: string,
-	scale:   f32,
+  device:  string,
+  key:     string,
+  axis:    string,
+  trigger: string,
+  scale:   f32,
 }
 
 main :: proc() {
-	sjson_data, read_err := os.read_entire_file("config/input.sjson", context.allocator)
-	if read_err != nil {
-		fmt.eprintln("Failed to read input.sjson:", read_err)
-		return
-	}
-	defer delete(sjson_data, context.allocator)
+  sjson_data, read_err := os.read_entire_file("config/input.sjson", context.allocator)
+  if read_err != nil {
+    fmt.eprintln("Failed to read input.sjson:", read_err)
+    return
+  }
+  defer delete(sjson_data, context.allocator)
 
-	cfg: Config
-	if err := json.unmarshal(sjson_data, &cfg, .SJSON); err != nil {
-		fmt.eprintln("SJSON parse error:", err)
-		return
-	}
+  cfg: Config
+  if err := json.unmarshal(sjson_data, &cfg, .SJSON); err != nil {
+    fmt.eprintln("SJSON parse error:", err)
+    return
+  }
 
-	fmt.println("Left Stick Deadzone:", cfg.devices.gamepad.left_stick_deadzone)
-	fmt.println("Right Stick Deadzone:", cfg.devices.gamepad.right_stick_deadzone)
+  fmt.println("Left Stick Deadzone:", cfg.devices.gamepad.left_stick_deadzone)
+  fmt.println("Right Stick Deadzone:", cfg.devices.gamepad.right_stick_deadzone)
 
-	for action_name, &action in cfg.actions {
-		for &binding in action.bindings {
-			fmt.printfln("%q = %#v", action_name, binding)
-		}
-	}
+  for action_name, &action in cfg.actions {
+    for &binding in action.bindings {
+      fmt.printfln("%q = %#v", action_name, binding)
+    }
+  }
 }
 ```
 
