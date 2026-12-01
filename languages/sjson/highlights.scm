@@ -1,20 +1,24 @@
 (pair
   key: (key) @variable)
 
+(pair
+  key: (key
+    (identifier) @variable))
+
 [
   (string)
   (multiline_string)
 ] @string
 
-(number) @number
-(boolean) @boolean
+(number) @constant.builtin
+(boolean) @constant.builtin
 (null) @constant.builtin
-(identifier) @constant
+(identifier) @variable
 
 [
   "="
   ":"
-] @operator
+] @punctuation
 
 [
   ","
