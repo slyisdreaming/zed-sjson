@@ -1,6 +1,7 @@
 name = "SJSON"
 grammar = "sjson"
 path_suffixes = ["sjson"]
+tab_size = 2
 line_comments = ["// "]
 block_comment = ["/* ", " */"]
 autoclose_before = ",]}"
