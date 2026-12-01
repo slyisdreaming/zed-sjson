@@ -1,5 +1,5 @@
 (pair
-  key: (key) @property)
+  key: (key) @variable)
 
 [
   (string)
