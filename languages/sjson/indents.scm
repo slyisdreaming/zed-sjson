@@ -1,9 +1,8 @@
-[
-  "{"
-  "["
-] @indent
+(array "]" @end) @indent
+(object "}" @end) @indent
 
-[
-  "}"
-  "]"
-] @outdent
+(ERROR
+  [
+    "{"
+    "["
+  ]) @indent

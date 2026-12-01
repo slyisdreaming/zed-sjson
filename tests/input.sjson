@@ -1,65 +1,65 @@
 devices = {
   gamepad = {
-		left_stick_deadzone = 0.15
-		right_stick_deadzone = 0.25
-	}
+    left_stick_deadzone = 0.15
+    right_stick_deadzone = 0.25
+  }
 }
 
 actions = {
   Move = {
     type = "Float2"
-		normalize = true
-		bindings = [
-			{ device = "Keyboard" key = "W" axis = "Y" scale = 1.0 }
-			{ device = "Keyboard" key = "A" axis = "X" scale = -1.0 }
-			{ device = "Keyboard" key = "S" axis = "Y" scale = -1.0 }
-			{ device = "Keyboard" key = "D" axis = "X" scale = 1.0 }
-			{ device = "Gamepad" stick = "Left" axis = "XY" }
-		]
-	}
+    normalize = true
+    bindings = [
+      { device = "Keyboard" key = "W" axis = "Y" scale = 1.0 }
+      { device = "Keyboard" key = "A" axis = "X" scale = -1.0 }
+      { device = "Keyboard" key = "S" axis = "Y" scale = -1.0 }
+      { device = "Keyboard" key = "D" axis = "X" scale = 1.0 }
+      { device = "Gamepad" stick = "Left" axis = "XY" }
+    ]
+  }
 
-	PauseGame = {
-		type = "Bool"
-		bindings = [
-			{ device = "Keyboard" key = "P" trigger = "Press" }
-		]
-	}
+  PauseGame = {
+    type = "Bool"
+    bindings = [
+      { device = "Keyboard" key = "P" trigger = "Press" }
+    ]
+  }
 
-	ResetGame = {
-		type = "Bool"
-		bindings = [
-			{ device = "Keyboard" key = "Ctrl+Shift+R" trigger = "Release" }
-		]
-	}
+  ResetGame = {
+    type = "Bool"
+    bindings = [
+      { device = "Keyboard" key = "Ctrl+Shift+R" trigger = "Release" }
+    ]
+  }
 
-	QuitGame = {
-		type = "Bool"
-		bindings = [
-			{ device = "Keyboard" key = "Escape" trigger = "Release" }
-		]
-	}
+  QuitGame = {
+    type = "Bool"
+    bindings = [
+      { device = "Keyboard" key = "Escape" trigger = "Release" }
+    ]
+  }
 
-	AdjustTimeScale = {
-		type = "Float"
-		bindings = [
-			{ device = "Keyboard" key = "LeftBracket" trigger = "Repeat" value = -0.1 }
-			{ device = "Keyboard" key = "RightBracket" trigger = "Repeat" value = 0.1 }
-		]
-	}
+  AdjustTimeScale = {
+    type = "Float"
+    bindings = [
+      { device = "Keyboard" key = "LeftBracket" trigger = "Repeat" value = -0.1 }
+      { device = "Keyboard" key = "RightBracket" trigger = "Repeat" value = 0.1 }
+    ]
+  }
 
-	SelectOption = {
-		type = "Int"
-		bindings = [
+  SelectOption = {
+    type = "Int"
+    bindings = [
       { device = "Keyboard" key = "0" trigger = "Press" value = 0 }
-			{ device = "Keyboard" key = "1" trigger = "Press" value = 1 }
-			{ device = "Keyboard" key = "2" trigger = "Press" value = 2 }
-			{ device = "Keyboard" key = "3" trigger = "Press" value = 3 }
-			{ device = "Keyboard" key = "4" trigger = "Press" value = 4 }
-			{ device = "Keyboard" key = "5" trigger = "Press" value = 5 }
-			{ device = "Keyboard" key = "6" trigger = "Press" value = 6 }
-			{ device = "Keyboard" key = "7" trigger = "Press" value = 7 }
-			{ device = "Keyboard" key = "8" trigger = "Press" value = 8 }
-			{ device = "Keyboard" key = "9" trigger = "Press" value = 9 }
-		]
-	}
+      { device = "Keyboard" key = "1" trigger = "Press" value = 1 }
+      { device = "Keyboard" key = "2" trigger = "Press" value = 2 }
+      { device = "Keyboard" key = "3" trigger = "Press" value = 3 }
+      { device = "Keyboard" key = "4" trigger = "Press" value = 4 }
+      { device = "Keyboard" key = "5" trigger = "Press" value = 5 }
+      { device = "Keyboard" key = "6" trigger = "Press" value = 6 }
+      { device = "Keyboard" key = "7" trigger = "Press" value = 7 }
+      { device = "Keyboard" key = "8" trigger = "Press" value = 8 }
+      { device = "Keyboard" key = "9" trigger = "Press" value = 9 }
+    ]
+  }
 }
