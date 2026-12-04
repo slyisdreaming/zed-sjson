@@ -6,10 +6,10 @@
 
 * **Syntax highlighting** (unquoted and quoted keys, `=` and `:` separators, numbers, booleans, `null`).
 * **Multiline strings** (`""" ... """`).
-* **Comments** (`//` and `/* */`) with toggle comment support (`Ctrl+/` or `Cmd+/`).
+* **Comments** (`//` and `/* */`) with toggle comment support (`Ctrl+/`).
 * **Smart indentation** on `Enter` inside `{}` objects and `[]` arrays.
 * **Code folding** for objects, arrays, multiline strings, and block comments.
-* **Outline / Symbol navigation** (`Ctrl+Shift+O` or `Cmd+Shift+O`).
+* **Outline / Symbol navigation** (`Ctrl+Shift+O`).
 
 ## Installation
 
@@ -19,7 +19,7 @@
    ```bash
    git clone https://github.com/slyisdreaming/zed-sjson
    ```
-2. Open Zed and open the Command Palette (`Ctrl+Shift+P` or `Cmd+Shift+P`).
+2. Open Zed and open the Command Palette (`Ctrl+Shift+P`).
 3. Run **`zed: install dev extension`**.
 4. Select the cloned `zed-sjson` directory.
 
@@ -121,7 +121,7 @@ actions = {
 
 ## Usage in Odin
 
-The [Odin](https://odin-lang.org) standard library (`core:encoding/json`) supports both **JSON5** and **SJSON** out of the box. Pass `.JSON5` or `.SJSON` as the specification argument to `json.unmarshal` or `json.parse`.
+The [Odin](https://odin-lang.org) standard library (`core:encoding/json`) supports both **SJSON** and **JSON5** out of the box. Pass `.SJSON` or `.JSON5` as the specification argument to `json.unmarshal` or `json.parse`.
 
 ```odin
 package main
@@ -187,7 +187,7 @@ If you modify `grammar.js`, you need to regenerate the Tree-sitter C parser befo
     ```bash
     sudo pacman -S tree-sitter-cli
     ```
-2. Navigate to the grammar directory and generate the parser (requires [Node.js](https://nodejs.org)):
+2. Navigate to the grammar directory and generate the parser:
     ```bash
     cd grammars/sjson
     tree-sitter generate
@@ -199,7 +199,8 @@ If you modify `grammar.js`, you need to regenerate the Tree-sitter C parser befo
     git rev-parse HEAD
     ```
 4. Update the `rev` field in `extension.toml` with the new commit hash.
-5. In Zed, run **`zed: reload extensions`** from the Command Palette (`Ctrl+Shift+P` or `Cmd+Shift+P`).
+5. In Zed, run **`zed: install dev extension`** from the Command Palette (`Ctrl+Shift+P`).
+6. Select the cloned `zed-sjson` directory.
 
 ## License
 
