@@ -8,6 +8,6 @@ repository = "https://github.com/slyisdreaming/zed-sjson"
 
 [grammars.sjson]
 repository = "https://github.com/slyisdreaming/zed-sjson"
-#repository = "file:///home/sly/Projects/zed-sjson"
+#repository = "/home/sly/.local/share/zed/extensions/installed/zed-sjson"
 rev = "9a165d1c931de90bec2787870660d43c24545fc8"
 path = "tree-sitter-sjson"
