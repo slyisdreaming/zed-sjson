@@ -189,7 +189,7 @@ If you modify `grammar.js`, you need to regenerate the Tree-sitter C parser befo
     ```
 2. Navigate to the grammar directory and generate the parser:
     ```bash
-    cd grammars/sjson
+    cd tree-sitter-sjson
     tree-sitter generate
     ```
 3. Commit the updated `src/` files and copy the new commit hash:
